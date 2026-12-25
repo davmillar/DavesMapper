@@ -43,7 +43,20 @@ RewriteRule ^con/?$ /conv/index.php [QSA]
 RewriteRule ^[a-z\-]+/?$ / [QSA]
 
 RedirectMatch 404 /\.git
+RedirectMatch 404 /db
 
+<Files .editorconfig>
+  order allow,deny
+  deny from all
+</Files>
+<Files .gitattributes>
+  order allow,deny
+  deny from all
+</Files>
+<Files .gitignore>
+  order allow,deny
+  deny from all
+</Files>
 <Files .htaccess>
   order allow,deny
   deny from all

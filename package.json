@@ -21,11 +21,11 @@
     "build": "gulp && bash build.sh"
   },
   "dependencies": {
-    "jquery": "^3.7.1",
+    "jquery": "^3.8.0",
     "jquery-migrate": "^3.6.0"
   },
   "devDependencies": {
-    "@babel/preset-env": "^8.0.7",
+    "@babel/preset-env": "^8.1.5",
     "gulp": "^5.0.1",
     "gulp-babel": "^8.1.0",
     "gulp-clean-css": "^4.3.0",
